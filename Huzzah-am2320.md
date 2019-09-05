@@ -25,3 +25,5 @@ Code
 * Homeassistant configuration - [../huzzah_am2320/homeassistant_configuration.yaml](https://github.com/stigsk/mqtt/blob/master/huzzah_am2320/homeassistant_configuration.yaml)
 * Homeassistant customize - [../huzzah_am2320/homeassistant_customize.yaml](https://github.com/stigsk/mqtt/blob/master/huzzah_am2320/homeassistant_customize.yaml)
   * Not required, but this is one way to work around a limitation of mqtt sensor platform which is that friendly names cannot be entered manually 
+
+--not complete--
