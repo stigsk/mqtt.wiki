@@ -21,8 +21,8 @@ This project incorporates the following elements to realize a durable, wireless,
   * ArduinoJson - Mqtt
 
 ## Description
-In short, the ESP8266 chip comes alive and all applicable objects are initialized. Some delay is added now and then to secure high quality sensor reading, and response for an asynchronous request for current time.
-After taking the reading, all the information is wrapped in a two separate json blocks, payload and attributes, which in turn are both published to a mqtt broker. Finally, ESP.deepSleep(sleepTime) is called, and hence the chip goes a sleep for a designated period of time.
+In short, the ESP8266 chip comes alive and all applicable objects are initialized. Some delay is added to secure a high quality sensor reading, and also  the response from an asynchronous ntp request.
+After the reading is secured, all the the applicable data is wrapped inside two separate json blocks, payload and attributes. In turn these are both published to a mqtt broker under different topics respectively. The main reason for publishing related data under different mqtt topics is that the Homeassistant mqtt sensor platform can only associate additional attributes to a state if they originate from a separate topic. Finally, ESP.deepSleep(sleepTime) is called, and the chip goes to sleep for the designated period of time. 
 
 ## Code
 * Arduino - [../huzzah_am2320/huzzah_am2320.ino](https://github.com/stigsk/mqtt/blob/master/huzzah_am2320/huzzah_am2320.ino)
