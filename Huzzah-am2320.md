@@ -9,16 +9,19 @@ Hardware
 * Adjustable prototyping board
 * Headers/wire/soldering gear
 
-Software
-* ESP8266WiFi - Wifi
-* Adafruit_AM2320 - Sensor
-* NTPClient - Time
-* WiFiClient - Time
-* WiFiUdp - Time
-* PubSubClient - Mqtt
-* ArduinoJson - Mqtt
+Arduino libraries
+* Wifi - ESP8266WiFi
+* Sensor - Adafruit_AM2320
+* Time
+* * WiFiUdp
+* * NTPClient
+* Mqtt
+* * WiFiClient - Mqtt
+* * PubSubClient - Mqtt
+* * ArduinoJson - Mqtt
 
 Code
 * Arduino - [../huzzah_am2320/huzzah_am2320.ino](https://github.com/stigsk/mqtt/blob/master/huzzah_am2320/huzzah_am2320.ino)
 * Homeassistant configuration - [../huzzah_am2320/homeassistant_configuration.yaml](https://github.com/stigsk/mqtt/blob/master/huzzah_am2320/homeassistant_configuration.yaml)
 * Homeassistant customize - [../huzzah_am2320/homeassistant_customize.yaml](https://github.com/stigsk/mqtt/blob/master/huzzah_am2320/homeassistant_customize.yaml)
+* * Not required, but this is one way to work around a limitation of mqtt sensor platform which is that friendly names cannot be entered manually 
