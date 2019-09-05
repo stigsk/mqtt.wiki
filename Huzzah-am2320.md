@@ -19,5 +19,6 @@ Software
 * ArduinoJson - Mqtt
 
 Code
-* Arduino - 
-* Homeassitant - 
+* Arduino - [../huzzah_am2320/huzzah_am2320.ino](https://github.com/stigsk/mqtt/blob/master/huzzah_am2320/huzzah_am2320.ino)
+* Homeassistant configuration - [../huzzah_am2320/homeassistant_configuration.yaml](https://github.com/stigsk/mqtt/blob/master/huzzah_am2320/homeassistant_configuration.yaml)
+* Homeassistant customize - [../huzzah_am2320/homeassistant_customize.yaml](https://github.com/stigsk/mqtt/blob/master/huzzah_am2320/homeassistant_customize.yaml)
