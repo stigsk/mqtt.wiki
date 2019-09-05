@@ -1,0 +1,1 @@
+This is where I intend to publish my mqtt-based Arduino vs. Homeassistant projects. Enjoy
