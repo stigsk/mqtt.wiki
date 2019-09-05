@@ -3,7 +3,7 @@ This project incorporates the following elements to realize a durable, wireless,
 Hardware
 * Plastic casing
 * Adafruit Feather Huzzah ESP8266 Wifi
-* Rechargable (Lipo) JST battery 
+* Rechargable (Lipo) JST-PH battery 
 * AM2320 sensor
 * 2x 10K resistors
 * Adjustable prototyping board
