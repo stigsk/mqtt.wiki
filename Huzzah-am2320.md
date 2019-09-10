@@ -32,4 +32,6 @@ After the reading is secured, all the the applicable data is wrapped inside two 
   * [../huzzah_am2320/homeassistant_customize.yaml](https://github.com/stigsk/mqtt/blob/master/huzzah_am2320/homeassistant_customize.yaml)
   * Not required, but this is one way to work around a limitation of mqtt sensor platform which is that friendly names cannot be entered manually 
 
+## Breadboard
+![Huzzah am2320 breadboard](https://github.com/stigsk/mqtt/blob/master/huzzah_am2320/huzzah_am2320_bb.png)
 --not complete--
