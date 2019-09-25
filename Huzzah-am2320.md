@@ -1,7 +1,7 @@
 This project incorporates the following elements to realize a durable, wireless, long lasting and Homeassistant friendly temperature/humidity sensor
 
 ## Hardware
-* ![Plastic casing(../huzzah_am2320/images/IMG_1023.jpeg)]
+* ![Plastic casing](../huzzah_am2320/images/IMG_1023.jpeg)
 * Adafruit Feather Huzzah ESP8266 Wifi
 * Rechargable (Lipo) JST-PH battery 
 * AM2320 sensor
